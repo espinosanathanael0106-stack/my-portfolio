@@ -1,0 +1,1049 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=4cb38b09-ca3a-42d1-b645-8d5612bc6549
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="The personal portfolio of an ITMAWD student passionate about web development, programming, and technology.">
+    <meta name="theme-color" content="#07111f">
+
+    <title>My Portfolio | Front-End Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    >
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =====================================
+         SKILLS READING PANEL
+    ====================================== -->
+    <div class="skill-reader" id="skill-reader" hidden aria-hidden="true">
+
+        <div class="skill-reader-box">
+
+            <div class="skill-reader-header">
+
+                <div>
+                    <p class="skill-reader-category" id="skill-reader-category">
+                        TECHNOLOGY
+                    </p>
+
+                    <h2 id="skill-reader-title">HTML5</h2>
+                </div>
+
+                <button
+                    type="button"
+                    class="skill-reader-close"
+                    id="skill-reader-close"
+                    aria-label="Close reading panel">
+                    &times;
+                </button>
+
+            </div>
+
+            <div class="skill-reader-divider"></div>
+
+            <article class="skill-reader-content" id="skill-reader-content">
+            </article>
+
+            <div class="skill-reader-footer">
+                <span>MY LEARNING JOURNEY</span>
+                <span>END OF ARTICLE</span>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- =====================================
+         PORTFOLIO LOADING SCREEN
+    ====================================== -->
+    <div class="install-loader" id="install-loader" aria-live="polite">
+
+        <div class="install-box">
+
+            <div class="loader-brand">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span>PORTFOLIO<span class="logo-dot">.</span></span>
+            </div>
+
+            <div class="loader-orbit">
+                <div class="loader-orbit-ring"></div>
+                <div class="loader-orbit-ring ring-two"></div>
+
+                <div class="loader-center">
+                    <span>&lt;/&gt;</span>
+                </div>
+            </div>
+
+            <p class="install-label">
+                WELCOME TO MY DIGITAL SPACE
+            </p>
+
+            <h1>
+                Crafting<br>
+                <span>Experience.</span>
+            </h1>
+
+            <p class="install-description">
+                Preparing creativity, code, and design...
+            </p>
+
+            <div class="install-progress-info">
+                <span id="install-status">Loading portfolio</span>
+                <span id="install-percent">0%</span>
+            </div>
+
+            <div class="install-track">
+                <div class="install-fill" id="install-fill"></div>
+            </div>
+
+            <p class="install-footer">
+                HTML <span>·</span> CSS <span>·</span> JAVASCRIPT
+            </p>
+
+        </div>
+    </div>
+
+
+<!-- =====================================
+     WELCOME INTRO
+====================================== -->
+<div class="welcome-screen" id="welcome-screen">
+
+    <div class="welcome-content">
+
+        <p class="welcome-small">
+            WELCOME TO
+        </p>
+
+        <h1>
+            My Portfolio Website
+        </h1>
+
+        <p class="welcome-description">
+            A little world of code.
+        </p>
+
+        <div
+            class="welcome-terminal"
+            id="welcome-terminal"
+            aria-live="polite">
+
+            <div class="terminal-header">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-title">SYSTEM TERMINAL</span>
+            </div>
+
+            <div class="terminal-body">
+
+                <p class="terminal-line" id="terminal-line-1"></p>
+                <p class="terminal-line" id="terminal-line-2"></p>
+                <p class="terminal-line" id="terminal-line-3"></p>
+                <p class="terminal-line" id="terminal-line-4"></p>
+
+            </div>
+
+        </div>
+
+        <button
+            class="enter-button"
+            id="enter-button"
+            type="button">
+
+            Enter Portfolio <span>↘</span>
+
+        </button>
+
+    </div>
+
+</div>
+
+
+   
+
+    <!-- =====================================
+         BACKGROUND EFFECTS
+    ====================================== -->
+    <div class="background-grid" aria-hidden="true"></div>
+
+    <div class="lightning-background" aria-hidden="true">
+        <div class="lightning bolt-one"></div>
+        <div class="lightning bolt-two"></div>
+        <div class="lightning bolt-three"></div>
+    </div>
+
+    <div class="background-glow" aria-hidden="true"></div>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+    <header class="header">
+
+        <a href="#home" class="logo nav-link" aria-label="Go to Home">
+            <span class="logo-mark">&lt;/&gt;</span>
+            <span>PORTFOLIO<span class="logo-dot">.</span></span>
+        </a>
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="nav-link active" aria-current="page">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#achievement" class="nav-link">Achievement</a>
+            <a href="#contacts" class="nav-link">Contacts</a>
+
+        </nav>
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+    <main class="main-content">
+
+        <!-- =====================================
+             HOME
+        ====================================== -->
+        <section class="page home-page active" id="home">
+
+            <div class="home-content page-content">
+
+                <div class="home-text reveal">
+
+                    <p class="section-eyebrow">
+                        <span class="status-dot"></span>
+                        HELLO, WELCOME TO MY PORTFOLIO
+                    </p>
+
+                    <h1 class="hero-title">
+                        FRONT-END<br>
+                        <span>DEVELOPER</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I'm an aspiring developer passionate about
+                        technology, programming, and creating clean,
+                        responsive, and meaningful digital experiences.
+                        Every project is an opportunity to learn,
+                        improve, and turn ideas into reality.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="primary-button page-link">
+                            Explore My Work <span>↗</span>
+                        </a>
+
+                        <a href="#contacts" class="secondary-button page-link">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                    <div class="hero-bottom">
+                        <span>HTML · CSS · JAVASCRIPT · JAVA</span>
+                    </div>
+
+                </div>
+
+
+                <!-- DRAGGABLE ID LACE -->
+                <div class="id-lace-wrapper reveal" id="id-lace-wrapper">
+
+                    <div class="id-lace" id="id-lace">
+
+                        <div class="lace-strap">
+                            <div class="lace-pattern"></div>
+                            <span class="lace-text">STI COLLEGE</span>
+                        </div>
+
+                        <div class="lace-connector"></div>
+
+                        <div class="id-clip">
+                            <div class="clip-hole"></div>
+                            <div class="clip-shine"></div>
+                        </div>
+
+                        <div class="id-holder">
+
+                            <div class="id-card">
+
+                                <div class="id-card-header">
+                                    <div class="sti-logo">STI</div>
+
+                                    <div class="school-name">
+                                        <strong>STI COLLEGE</strong>
+                                        <small>STUDENT IDENTIFICATION</small>
+                                    </div>
+                                </div>
+
+                                <div class="id-photo-container">
+                                    <img
+                                        src="images/Profile.jpg"
+                                        alt="Profile photo"
+                                        class="id-photo"
+                                        draggable="false">
+                                </div>
+
+                                <div class="id-card-info">
+
+                                    <p class="id-label">NAME</p>
+                                    <h3>Nathanael Espinosa</h3>
+
+                                    <p class="id-label">PROGRAM</p>
+                                    <p class="id-value">ITMAWD</p>
+
+                                    <div class="id-card-details">
+
+                                        <div>
+                                            <p class="id-label">YEAR</p>
+                                            <p class="id-value">SHS</p>
+                                        </div>
+
+                                        <div>
+                                            <p class="id-value">STUDENT</p>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="id-card-bottom">
+                                    <span>STI EDUCATION SERVICES</span>
+                                    <span class="id-card-barcode">▥ ▥ ▥ ▥ ▥</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             ABOUT ME
+        ====================================== -->
+        <section class="page" id="about">
+
+            <div class="page-content">
+
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">GET TO KNOW ME</p>
+                    <h2>ABOUT <span>ME</span></h2>
+                    <p>
+                        Discover my background, interests, and journey
+                        in technology.
+                    </p>
+                </div>
+
+                <div class="about-layout">
+
+                    <div class="about-image-card reveal">
+
+                        <div class="about-image-frame">
+                            <img
+                                src="images/Profile.jpg"
+                                alt="My profile"
+                                loading="lazy"
+                                draggable="false">
+                        </div>
+
+                        <div class="about-image-caption">
+                            <span class="status-dot"></span>
+                            STUDENT · ASPIRING DEVELOPER
+                        </div>
+
+                    </div>
+
+                    <div class="about-text reveal">
+
+                        <p class="about-greeting">Hello, I'm</p>
+                        <h3>Nathanael <span>Espinosa</span></h3>
+
+                        <p>
+                            I'm an Information Technology in Mobile App
+                            and Web Development (ITMAWD) student at
+                            STI College Fairview with a growing passion
+                            for technology, programming, and digital
+                            innovation.
+                        </p>
+
+                        <p>
+                            My journey in technology is driven by curiosity
+                            and the desire to understand how things work.
+                            I enjoy exploring programming concepts,
+                            experimenting with code, and turning ideas
+                            into functional digital experiences.
+                        </p>
+
+                        <p>
+                            Through my studies and personal projects,
+                            I continue to develop my knowledge of web
+                            development, application development, and
+                            programming. I enjoy learning how different
+                            technologies work together to create useful
+                            and interactive applications.
+                        </p>
+
+                        <p>
+                            I believe that programming is more than
+                            writing lines of code. It requires creativity,
+                            logical thinking, patience, problem-solving,
+                            and the willingness to learn from mistakes.
+                            Every challenge gives me an opportunity
+                            to understand something new and improve
+                            my abilities.
+                        </p>
+
+                        <p>
+                            Aside from web development, I'm also interested
+                            in exploring Cybersecurity, Artificial
+                            Intelligence, and Data Science. These fields
+                            encourage me to look beyond what I currently
+                            know and discover the many possibilities
+                            that technology can offer.
+                        </p>
+
+                        <p>
+                            My goal is to become a skilled developer
+                            who can create meaningful, reliable, and
+                            innovative digital solutions. I understand
+                            that there is still a lot to learn, but I'm
+                            willing to take every step necessary
+                            to improve and grow.
+                        </p>
+
+                        <p>
+                            For me, every line of code is an opportunity
+                            to learn, and every project is another
+                            step toward the future I want to build.
+                        </p>
+
+                        <div class="about-info-grid">
+
+                            <div class="info-card">
+                                <span>EDUCATION</span>
+                                <strong>Senior High School</strong>
+                            </div>
+
+                            <div class="info-card">
+                                <span>STRAND</span>
+                                <strong>ITMAWD</strong>
+                            </div>
+
+                            <div class="info-card">
+                                <span>INTEREST</span>
+                                <strong>Technology & Programming</strong>
+                            </div>
+
+                            <div class="info-card">
+                                <span>CAREER INTEREST</span>
+                                <strong>Software Development</strong>
+                            </div>
+
+                        </div>
+
+                        <a href="#projects" class="primary-button page-link">
+                            View My Projects <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             SKILLS
+        ====================================== -->
+        <section class="page" id="skills">
+
+            <div class="page-content">
+
+                <div class="section-heading reveal">
+
+                    <p class="section-eyebrow">WHAT I WORK WITH</p>
+
+                    <h2>MY <span>SKILLS</span></h2>
+
+                    <p>
+                        Technologies and tools I'm learning and using
+                        throughout my development journey.
+                    </p>
+
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal" data-skill="html">
+
+                        <i class="devicon-html5-plain colored skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>HTML5</h3>
+
+                        <p>
+                            Creating the structure and organizing
+                            the content of web pages.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="skill-card reveal" data-skill="css">
+
+                        <i class="devicon-css3-plain colored skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>CSS3</h3>
+
+                        <p>
+                            Designing website layouts, visual styles,
+                            and responsive interfaces.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="skill-card reveal" data-skill="javascript">
+
+                        <i class="devicon-javascript-plain colored skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Learning to create interactive elements
+                            and dynamic website functionality.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="skill-card reveal" data-skill="java">
+
+                        <i class="devicon-java-plain colored skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>Java</h3>
+
+                        <p>
+                            Practicing programming fundamentals,
+                            logic, and problem-solving.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="skill-card reveal" data-skill="vscode">
+
+                        <i class="devicon-vscode-plain colored skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>VS Code</h3>
+
+                        <p>
+                            Using a code editor to write, organize,
+                            and develop programming projects.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+
+                    <article class="skill-card reveal" data-skill="github">
+
+                        <i class="devicon-github-original skill-logo"
+                           aria-hidden="true"></i>
+
+                        <h3>GitHub</h3>
+
+                        <p>
+                            Exploring ways to manage, organize,
+                            and share coding projects.
+                        </p>
+
+                        <button type="button" class="skill-read-button">
+                            Read More ↗
+                        </button>
+
+                    </article>
+
+                    <article class="skill-card reveal" data-skill="itsupport">
+
+    <i class="devicon-windows11-original colored skill-logo"
+       aria-hidden="true"></i>
+
+    <h3>IT Support</h3>
+
+    <p>
+        Learning computer troubleshooting, system maintenance,
+        and basic technical assistance.
+    </p>
+
+    <button type="button" class="skill-read-button">
+        Read More ↗
+    </button>
+
+</article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             PROJECTS
+        ====================================== -->
+        <section class="page" id="projects">
+
+            <div class="page-content">
+
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">MY CREATIVE WORK</p>
+                    <h2>FEATURED <span>PROJECTS</span></h2>
+                    <p>
+                        A collection of projects that reflect
+                        my creativity, learning, and development.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card reveal">
+
+                        <div class="project-image">
+                            <img
+                                src="images/Projects.png"
+                                alt="Preview of my church website project"
+                                loading="lazy"
+                                draggable="false">
+
+                            <span class="project-number">PROJECT 01</span>
+                        </div>
+
+                        <div class="project-details">
+
+                            <p class="project-type">WEB DEVELOPMENT</p>
+                            <h3>Church Website</h3>
+
+                            <p>
+                                The Church Website is a personal web
+                                development project created to establish
+                                an online platform where visitors can
+                                learn more about a church and its identity.
+                            </p>
+
+                            <p>
+                                The project focuses on presenting
+                                information through a clean and organized
+                                interface. Its purpose is to make the
+                                website easy to navigate while providing
+                                visitors with a convenient way to explore
+                                its content.
+                            </p>
+
+                            <p>
+                                During its development, I applied my
+                                knowledge of HTML to structure the
+                                website, CSS to design and organize
+                                its appearance, and JavaScript to add
+                                interactive functionality.
+                            </p>
+
+                            <p>
+                                Working on this project helped me
+                                understand how the different parts
+                                of front-end development work together.
+                                It also gave me an opportunity to
+                                practice organizing content, improving
+                                layouts, and creating a more user-friendly
+                                browsing experience.
+                            </p>
+
+                            <p>
+                                This project represents my continued
+                                growth as a developer. It reminds me
+                                that creating a website involves more
+                                than its appearance; it also requires
+                                planning, functionality, and attention
+                                to the experience of its visitors.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a
+                                href="https://churchwebsitedev.netlify.app"
+                                class="primary-button project-view-button"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                View Project <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             ACHIEVEMENTS
+        ====================================== -->
+        <section class="page" id="achievement">
+
+            <div class="page-content">
+
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">MILESTONES & RECOGNITION</p>
+                    <h2>MY <span>ACHIEVEMENTS</span></h2>
+                    <p>
+                        Experiences and accomplishments that motivate
+                        me to keep learning and improving.
+                    </p>
+                </div>
+
+                <div class="achievement-layout reveal">
+
+                    <button
+                        class="certificate-button"
+                        id="certificate-button"
+                        type="button"
+                        aria-label="View certificate in full size"
+                        aria-haspopup="dialog">
+
+                        <div class="certificate-frame">
+
+                            <img
+                                src="images/Cert.jpg"
+                                alt="Certificate for my second-place achievement"
+                                loading="lazy"
+                                draggable="false">
+
+                            <span class="certificate-caption">
+                                CLICK TO VIEW CERTIFICATE ↗
+                            </span>
+
+                        </div>
+
+                    </button>
+
+                    <div class="achievement-card">
+
+                        <div class="achievement-icon">✦</div>
+
+                        <p class="project-type">CODE FEST · COMPETITION</p>
+
+                        <h3>2nd Place</h3>
+
+                        <p class="achievement-title">
+                            Relief Goods Distribution Application
+                        </p>
+
+                        <p>
+                            One of my memorable milestones as a
+                            technology student was earning 2nd Place
+                            in Code Fest through our Relief Goods
+                            Distribution Application.
+                        </p>
+
+                        <p>
+                            The application was developed with the
+                            purpose of helping organize the distribution
+                            of relief goods to people in need. It
+                            highlights how technology can be used
+                            to support a more organized and manageable
+                            distribution process.
+                        </p>
+
+                        <p>
+                            Participating in this competition gave
+                            me the opportunity to experience how
+                            programming can be applied to address
+                            real-world needs. It challenged me to
+                            think critically, explore possible
+                            solutions, and understand the importance
+                            of developing applications with a
+                            meaningful purpose.
+                        </p>
+
+                        <p>
+                            Receiving 2nd Place made the experience
+                            even more memorable. Beyond the recognition,
+                            I value the knowledge, experience, and
+                            lessons gained throughout the process.
+                        </p>
+
+                        <p>
+                            This achievement motivates me to continue
+                            improving my programming skills and
+                            exploring ways to develop technology-based
+                            solutions that can make a positive
+                            difference in people's lives.
+                        </p>
+
+                        <p class="achievement-title">
+                            Technology becomes more meaningful
+                            when it is used to serve a purpose.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             CERTIFICATE LIGHTBOX
+        ====================================== -->
+        <div
+            class="certificate-lightbox"
+            id="certificate-lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Certificate preview"
+            hidden>
+
+            <button
+                class="certificate-close"
+                id="certificate-close"
+                type="button"
+                aria-label="Close certificate">
+                ×
+            </button>
+
+            <img
+                src="images/Cert.jpg"
+                alt="Full-size achievement certificate"
+                class="certificate-full-image"
+                draggable="false">
+
+        </div>
+
+
+        <!-- =====================================
+             CONTACTS
+        ====================================== -->
+        <section class="page" id="contacts">
+
+            <div class="page-content">
+
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">LET'S CONNECT</p>
+                    <h2>CONTACT <span>ME</span></h2>
+                    <p>
+                        Have a question, an idea, or simply want
+                        to connect? I'd be happy to hear from you.
+                    </p>
+                </div>
+
+                <div class="contacts-layout">
+
+                    <div class="contact-info reveal">
+
+                        <h3>Let's talk</h3>
+
+                        <p>
+                            Thank you for taking the time to explore
+                            my portfolio. If you have questions,
+                            feedback, or opportunities to connect,
+                            feel free to reach out through my social
+                            media or send me a message using the
+                            contact form.
+                        </p>
+
+                        <div class="social-links">
+
+                            <a
+                                href="https://www.facebook.com/share/19mHBwGw1y/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="social-link facebook-link"
+                                aria-label="Visit my Facebook profile">
+
+                                <span class="social-icon">f</span>
+
+                                <span>
+                                    <strong>Facebook</strong>
+                                    <small>Visit my profile</small>
+                                </span>
+
+                                <span class="social-arrow">↗</span>
+
+                            </a>
+
+                            <a
+                                href="https://www.instagram.com/nnathannnnnnnnnn/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="social-link instagram-link"
+                                aria-label="Visit my Instagram profile">
+
+                                <span class="social-icon instagram-icon">◎</span>
+
+                                <span>
+                                    <strong>Instagram</strong>
+                                    <small>@Ethan</small>
+                                </span>
+
+                                <span class="social-arrow">↗</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <form
+                        class="contact-form reveal"
+                        id="contact-form"
+                        action="https://formsubmit.co/espinosanathanael0106@gmail.com"
+                        method="POST">
+
+                        <input
+                            type="hidden"
+                            name="_captcha"
+                            value="false">
+
+                        <input
+                            type="hidden"
+                            name="_template"
+                            value="table">
+
+                        <div class="form-row">
+
+                            <label>
+                                Your Name
+
+                                <input
+                                    type="text"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    autocomplete="name"
+                                    maxlength="100"
+                                    required>
+                            </label>
+
+                            <label>
+                                Your Email
+
+                                <input
+                                    type="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    maxlength="150"
+                                    required>
+                            </label>
+
+                        </div>
+
+                        <label>
+                            Subject
+
+                            <input
+                                type="text"
+                                name="subject"
+                                placeholder="What's this about?"
+                                maxlength="150"
+                                required>
+                        </label>
+
+                        <label>
+                            Message
+
+                            <textarea
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                maxlength="3000"
+                                required></textarea>
+                        </label>
+
+                        <button
+                            type="submit"
+                            class="primary-button submit-button">
+                            Send Message <span>↗</span>
+                        </button>
+
+                        <p class="form-note" id="form-note" aria-live="polite">
+                            Your message will be sent through FormSubmit.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+    <footer class="footer">
+
+        <p>
+            © <span id="current-year">2026</span>
+            <span>My Portfolio</span> · Designed by Nathanael Espinosa.
+        </p>
+
+    </footer>
+
+</body>
+</html>
